@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<defs>
+ <pattern id="tiles" width="144" height="144" patternUnits="userSpaceOnUse"><path fill="#dae6f1" d="M0 0h144v144H0z"/><path fill="#556b84" d="M0 0h72v72H0zM72 72h72v72H72z"/></pattern>
+ <g id="p" fill="currentColor" stroke="#18293e" stroke-width="2.5"><path d="M25 32a14 14 0 1 1 22 0C44 42 57 47 56 53H16c-1-6 12-11 9-21Z"/><rect x="13" y="52" width="46" height="8" rx="3"/></g>
+ <g id="sense"><rect x="3" y="3" width="66" height="66" stroke="#124cff" stroke-width="4" fill="#4683ff" fill-opacity=".32"/><path fill="#124cff" d="M0 0h13v13H0z"/></g>
+ <linearGradient id="bg" x2=".9" y2="1"><stop stop-color="#19293f"/><stop offset="1" stop-color="#09111f"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<g transform="translate(55 40) rotate(-13) skewX(6)">
+ <path fill="url(#tiles)" stroke="#35465d" stroke-width="8" d="M0 0h576v576H0z"/>
+ <g color="#17202f"><use href="#p" x="72" y="72"/><use href="#p" x="144" y="72"/><use href="#p" x="216" y="216"/><use href="#p" x="432" y="144"/><use href="#p" x="504" y="72"/></g>
+ <g color="#fff"><use href="#p" x="216" y="288"/><use href="#p" x="72" y="360"/><use href="#p" x="432" y="360"/><use href="#p" x="360" y="432"/><use href="#p" x="144" y="432"/><use href="#p" x="0" y="432"/></g>
+ <use href="#sense" x="216" y="216"/><use href="#sense" x="216" y="288"/><use href="#sense" x="72" y="360"/><use href="#sense" x="432" y="144"/><use href="#sense" x="432" y="360"/>
+</g></svg>

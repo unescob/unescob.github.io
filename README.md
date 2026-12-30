@@ -1,69 +1,32 @@
-# vCard - Personal portfolio
+# Unesco Basnet · Engineering portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Open `index.html` in a browser to preview the website. The photos, fonts, illustrations and schematic are local. LinkedIn and the video demos require an internet connection.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+## GitHub Pages
 
-## Demo
+1. Extract the archive. Keep `index.html`, `assets/`, `.nojekyll` and `LICENSE` together in your Pages publishing directory. Preserve any existing domain or repository configuration.
+2. Commit and push those files to the branch that serves the site. There is no build step.
+3. Open the published page and check a project link and the GardenWatch schematic.
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+## Editing
 
-## Prerequisites
+- Use `index.html` to update the intro, project cards, project details, Endiatx experience, education, skills or contact links. Keep each card's fragment and its article ID identical.
+- Use `assets/style.css` for typography, colors, grid spacing and responsive layouts.
+- Use `assets/site.js` for the LoRa board view, project filters, dialogs and link copying.
+- The assembled and exploded board images are illustrations. The board photos, KiCad layouts and schematic in the GardenWatch project come from the build.
 
-Before you begin, ensure you have met the following requirements:
+## Direct links
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
-
-## Installing vCard
-
-To install **vCard**, follow these steps:
-
-Linux and macOS:
-
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
-
-
-## Sharing individual descriptions
-
-Opening a project updates the address bar. Copy that URL to share the full
- description directly. Click the Endiatx experience title to open its description
- and get its URL in the same way. Shared links open immediately, including after
- refresh. Back/Forward and Escape work with the descriptions.
-
-After uploading this version to the existing GitHub Pages repository, use:
-
-| Description | Direct URL |
+| Project | Fragment |
 | --- | --- |
-| LoRa Environmental Monitoring Node | https://unescob.github.io/#project-lora-environmental-monitor |
-| Autonomous Olympic Curling Robot | https://unescob.github.io/#project-curling-robot |
-| Custom Apple IIe-Style Computer | https://unescob.github.io/#project-apple-iie-computer |
-| Beat Saber | https://unescob.github.io/#project-beat-saber |
-| FPGA Music Player & Waveform Display | https://unescob.github.io/#project-fpga-music-player |
-| Fingerprint-Authenticated Door Opener | https://unescob.github.io/#project-fingerprint-door-opener |
-| Endiatx work experience | https://unescob.github.io/#experience-endiatx |
+| GardenWatch LoRa node | #project-lora-environmental-monitor |
+| Autonomous curling robot | #project-curling-robot |
+| Bare-metal RISC-V computer | #project-apple-iie-computer |
+| Fingerprint door opener | #project-fingerprint-door-opener |
+| FPGA waveform display | #project-fpga-music-player |
+| Chessboard occupancy | #project-chessboard-occupancy |
+| Wireless motion controller | #project-beat-saber |
+| Adjustable DC supply | #project-linear-supply |
+| Endiatx | #experience-endiatx |
 
-Only `index.html`, `assets/js/script.js`, and `assets/css/style.css` need to be
-replaced to enable this feature. This README documents the links. No build step,
-server configuration, or new dependency is required. Keep the `data-detail-id`
-values stable so previously shared URLs continue to work.
+Copy link uses the current site address. When previewing from disk, it uses the intended GitHub Pages address.
